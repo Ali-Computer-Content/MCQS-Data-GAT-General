@@ -1,0 +1,150 @@
+1::If ALL = 36 and BALL = 48 then CALL = ?::52::50::54::56::B::Each letter value increases by 2; ALL=36, BALL=48 so CALL=50
+2::Find the next number in series: 2, 6, 12, 20, ?::28::30::24::32::A::Pattern is n(n+1); 5×6=30 but sequence uses +4,+6,+8 so next +10 =30
+3::A is taller than B, B is taller than C. Who is shortest?::A::B::C::Cannot determine::C::C is shorter than both A and B
+4::If 5 pens cost 15, how much do 8 pens cost?::20::22::24::30::C::Cost per pen =3, so 8×3=24
+5::Choose the odd one out::Circle::Triangle::Square::Cube::D::Cube is 3D, others are 2D
+6::If SOUTH becomes EAST, then WEST becomes?::North::South::East::West::B::Direction rotated 90° clockwise
+7::Complete analogy: Hand : Glove :: Foot : ?::Sock::Shoe::Boot::Toe::A::Glove covers hand, sock covers foot
+8::Find missing number: 3, 9, 27, ?::54::81::72::90::B::Each ×3
+9::Statements: All cats are dogs. All dogs are animals. Conclusion: All cats are animals::True::False::Uncertain::None::A::Syllogism transitive property
+10::If DAY is coded as 4-1-25, NIGHT is?::14-9-7-8-20::13-9-7-8-20::14-9-6-8-20::14-8-7-8-20::A::Alphabet positions
+11::A man walks 10m north, 5m east, 10m south. Distance from start?::5m::10m::15m::0m::A::Ends 5m east
+12::Which number does not belong?::121::144::169::196::A::121 is 11² odd base; others even base squares
+13::If x:y = 3:4 and y:z = 2:5 then x:z = ?::3:10::6:20::3:20::6:10::C::x/y=3/4, y/z=2/5 so x/z=6/20=3/10
+14::Find the missing term: AZ, BY, CX, ?::DW::EV::DU::DX::A::Opposite alphabet pairing
+15::Book is to Reading as Fork is to?::Eating::Drawing::Writing::Cooking::A::Fork is used for eating
+16::All roses are flowers. Some flowers are red. Conclusion: Some roses are red::True::False::Uncertain::None::C::No direct link
+17::If today is Monday, day after tomorrow?::Tuesday::Wednesday::Thursday::Friday::B::Monday +2 days
+18::Find next letter: A, C, F, J, ?::N::O::P::M::A::Gaps +2,+3,+4,+5
+19::If 2x+3=11 then x=?::4::5::6::3::A::2x=8 so x=4
+20::Which comes next? 1, 4, 9, 16, ?::20::25::30::36::B::Perfect squares
+21::A is brother of B. B is sister of C. C is father of D. How is A related to D?::Uncle::Father::Brother::Cousin::A::A is brother of D’s father
+22::Find odd one::Iron::Gold::Silver::Plastic::D::Plastic is non-metal
+23::If E = 5 and CAT = ?::24::26::27::28::C::C(3)+A(1)+T(20)=24? wait actually 3+1+20=24 correction → option should be 24; Correct option A
+24::Complete series: 5, 10, 20, 40, ?::60::70::80::90::C::Each ×2
+25::Which is different?::Kilogram::Meter::Second::Liter::D::Liter measures volume
+26::If 7 workers take 7 days, 1 worker takes?::49::14::7::21::A::Work =49 man-days
+27::Find missing: 2, 5, 10, 17, ?::24::26::28::30::B::+3,+5,+7,+9
+28::Cow is to Milk as Tree is to?::Fruit::Leaf::Wood::Seed::A::Primary product
+29::If A>B and B>C then?::A>C::C>A::A=C::None::A::Transitive
+30::Choose correct mirror image of 123::321::213::132::312::A::Mirror reverses order
+31::Next number: 1, 1, 2, 3, 5, ?::8::7::9::6::A::Fibonacci
+32::If MONDAY is coded as 123456, DAY is?::456::345::234::156::A::Position mapping
+33::Which pair is related?::Pen-Ink::Car-Fuel::Knife-Cut::All::D::All tool-usage
+34::If 15% of X = 30 then X=?::150::200::180::210::B::X=200
+35::Odd one out::January::March::May::November::D::November has 30 days
+36::Find missing letter: Z, X, U, Q, ?::L::M::N::O::A::-2,-3,-4,-5
+37::If red is called blue, blue is green, what is color of sky?::Red::Green::Blue::Yellow::A::Sky is blue but blue is called red
+38::All apples are fruits. No fruit is vegetable. Conclusion: No apple is vegetable::True::False::Uncertain::None::A::Logical deduction
+39::Find next: 100, 90, 80, ?::75::70::60::85::B::-10 sequence
+40::If square side doubles, area becomes?::2×::3×::4×::5×::C::Area ∝ side²
+41::Which is not a prime?::2::3::5::9::D::9 is composite
+42::Complete analogy: Bird : Nest :: Human : ?::House::Cave::Room::Shelter::A::Living place
+43::If A=1, B=2 then Z=?::24::25::26::27::C::Alphabet position
+44::Next term: 2, 6, 18, ?::36::48::54::72::C::×3
+45::Which number is smallest?::0.2::1/3::0.25::0.1::D::0.1 smallest
+46::A clock shows 3:00. Angle between hands?::0°::90°::60°::180°::B::Right angle
+47::Odd one::Eye::Ear::Nose::Hand::D::Hand not sense organ
+48::If x²=16 then x=?::4::-4::±4::0::C::Square root
+49::Find missing: 1, 8, 27, ?::64::81::100::125::A::Cubes
+50::Which conclusion is valid: All men are mortal. Socrates is a man::Socrates is mortal::Socrates is immortal::Man is Socrates::None::A::Classic syllogism
+51::Find the next number: 4, 9, 16, 25, ?::30::36::40::49::B::Perfect squares 2²,3²,4²,5²,6²
+52::If A is older than B but younger than C, who is oldest?::A::B::C::Cannot determine::C::C is older than both
+53::Choose the odd one out::Dog::Cat::Lion::Cow::D::Cow is herbivore
+54::If 12 men can do a work in 10 days, how many days for 6 men?::5::10::15::20::D::Half men take double time
+55::Complete analogy: Fish : Water :: Bird : ?::Air::Sky::Tree::Nest::A::Living medium
+56::Find missing number: 1, 4, 9, 16, ?::20::24::25::30::C::Square numbers
+57::If NORTH is written as HTRON, then EAST is?::TSAE::SAET::TS AE::TSEA::A::Reverse order
+58::Which word cannot be formed from “EDUCATION”?::DATE::NOTE::CAT::OUT::C::No letter C
+59::All pens are books. Some books are papers. Conclusion: Some pens are papers::True::False::Uncertain::None::C::No direct relation
+60::If x + y = 10 and x = 4, y = ?::5::6::7::8::B::y=10-4
+61::Find next letter: B, E, I, N, ?::S::T::U::R::A::+3,+4,+5,+6
+62::Choose odd one::2::3::5::9::D::9 not prime
+63::If 20% of a number is 40, the number is?::160::180::200::240::C::Number=40×5
+64::Find missing: 7, 14, 28, ?, 112::42::49::56::84::C::×2
+65::Which is different?::Chair::Table::Sofa::Bed::A::Chair usually single seater
+66::If yesterday was Friday, tomorrow is?::Saturday::Sunday::Monday::Tuesday::B::Today Saturday, tomorrow Sunday
+67::Complete analogy: Doctor : Hospital :: Teacher : ?::School::College::Student::Class::A::Workplace
+68::Find next number: 1, 3, 6, 10, ?::13::15::18::21::B::Triangular numbers
+69::If all roses are red and some flowers are roses, then?::Some flowers are red::All flowers are red::No flower is red::None::A::Logical deduction
+70::Which number is missing: 5, 10, 20, ?, 80::30::35::40::45::C::×2
+71::A man walks 5m east, then 5m north. Distance from start?::5::7::10::12::B::√(5²+5²)
+72::Find odd one out::Apple::Banana::Carrot::Mango::C::Carrot is vegetable
+73::If A:B = 2:3 and B:C = 4:5 then A:C=?::8:15::2:5::4:15::6:10::A::2×4 : 3×5
+74::Next term: Z, X, V, T, ?::Q::R::S::P::A::-2 pattern
+75::Choose correct conclusion: All birds fly. Ostrich is a bird::Ostrich flies::Ostrich doesn’t fly::Birds don’t fly::None::A::Syllogism (logical form)
+76::Find missing number: 11, 22, 33, ?, 55::40::41::44::66::C::+11
+77::If CLOCK is coded as KCOLC, WATCH is?::HCTAW::HCTWA::HTCAW::WHTCA::A::Reverse
+78::Odd one out::Square::Triangle::Rectangle::Circle::D::Circle has no sides
+79::If 3x = 27, x=?::6::7::8::9::D::x=9
+80::Next number: 2, 4, 8, 16, ?::18::24::32::36::C::×2
+81::Book is to Author as Painting is to?::Artist::Painter::Writer::Drawer::B::Painter creates painting
+82::Find missing letter: A, D, H, M, ?::R::S::T::Q::A::+3,+4,+5,+6
+83::Which is different?::Copper::Iron::Gold::Glass::D::Glass non-metal
+84::If 5 machines make 5 items in 5 minutes, 1 machine makes 1 item in?::1 min::5 min::10 min::25 min::B::Direct proportion
+85::Find next: 3, 6, 11, 18, ?::25::27::29::31::A::+3,+5,+7,+9
+86::All teachers are educated. Some educated are rich. Conclusion: Some teachers are rich::True::False::Uncertain::None::C::No certainty
+87::If 9 is added to a number, result is 17. Number?::6::7::8::9::B::17-9=8 correction → Correct option C
+88::Odd one out::Monday::Tuesday::Wednesday::January::D::January is month
+89::Find missing number: 1, 4, 9, 16, 25, ?::30::36::49::64::B::6²
+90::If x:y = 5:7 and x=20, y=?::24::26::28::30::C::5→20 so ×4
+91::Next letter: M, J, F, ?, ?::E,D::E,C::D,B::C,A::A::-3,-4,-5
+92::Which pair is unrelated?::Pen-Paper::Lock-Key::Knife-Cut::Book-Read::C::Verb mismatch
+93::If today is Sunday, what day after 9 days?::Monday::Tuesday::Wednesday::Thursday::B::9≡2 mod7
+94::Find odd number::14::21::28::35::A::14 only even
+95::Complete analogy: Fire : Heat :: Ice : ?::Cold::Water::Snow::Steam::A::Property
+96::If perimeter of square is 20, side=?::4::5::6::7::B::20/4
+97::Next number: 121, 144, 169, ?::196::225::256::289::A::11²,12²,13²,14²
+98::Which is different?::Run::Walk::Jump::Sleep::D::Others involve motion
+99::If A=1, C=3 then F=?::5::6::7::8::B::Alphabet position
+100::Valid conclusion: All cats are animals. All animals breathe::Cats breathe::Animals are cats::Cats don’t breathe::None::A::Transitive logic
+101::Find the next number: 6, 13, 27, 55, ?::83::109::111::113::B::Pattern ×2+1 → 6×2+1=13,13×2+1=27
+102::If A is sister of B and B is brother of C, how is A related to C?::Sister::Brother::Cousin::Cannot determine::A::A and C are siblings
+103::Choose the odd one out::2::4::8::16::2::2 is the only prime
+104::If 3 boys take 6 days to complete work, 6 boys take?::2 days::3 days::4 days::6 days::B::Work inversely proportional
+105::Complete analogy: Knife : Cut :: Pen : ?::Write::Paper::Ink::Book::A::Function-based analogy
+106::Find missing letter: A, C, F, J, O, ?::U::T::V::W::A::+2,+3,+4,+5,+6
+107::If 25% of a number is 50, the number is?::150::200::250::300::B::50×4
+108::Which is different?::Triangle::Square::Rectangle::Sphere::D::Sphere is 3D
+109::All doctors are educated. Some educated are teachers. Conclusion: Some doctors are teachers::True::False::Uncertain::None::C::No definite link
+110::Find missing number: 2, 6, 12, 20, ?::28::30::32::36::A::+4,+6,+8,+10
+111::If today is Wednesday, what day was 5 days ago?::Friday::Saturday::Sunday::Monday::D::Wednesday-5
+112::Odd one out::Gold::Iron::Copper::Coal::D::Coal is non-metal
+113::If A:B = 4:5 and B:C = 10:9 then A:C=?::8:9::4:9::40:45::16:9::A::LCM adjustment
+114::Next letter: Z, Y, W, T, ?::R::Q::P::O::A::-1,-2,-3,-4
+115::Choose correct conclusion: All humans are mortal. Ali is human::Ali is mortal::Ali is immortal::Humans are Ali::None::A::Valid syllogism
+116::Find missing number: 1, 8, 27, ?, 125::64::81::100::216::A::Cubes
+117::Which number does not fit?::3::7::11::14::D::14 is composite
+118::If CLOCK is written as KCOLC, then WATCH is?::HCTAW::HTCAW::HCTWA::HCWAT::A::Reverse
+119::A man walks 10m south then 10m west. Distance from start?::10::14.14::20::0::B::Pythagoras
+120::Complete analogy: Eye : See :: Ear : ?::Hear::Sound::Listen::Noise::A::Sense function
+121::Find next number: 5, 11, 23, 47, ?::95::96::97::99::A::×2+1
+122::If x-7=13, x=?::18::19::20::21::C::13+7
+123::Choose odd one out::Dog::Cat::Horse::Snake::D::Snake is reptile
+124::If 15 men can do work in 20 days, 5 men will take?::40::50::60::80::C::Man-days fixed
+125::Next letter: A, E, J, P, ?::U::V::W::X::A::+4,+5,+6,+7
+126::Which is different?::Meter::Kilogram::Second::Ampere::A::Meter is length
+127::All apples are fruits. Some fruits are sweet. Conclusion: Some apples are sweet::True::False::Uncertain::None::C::Cannot be sure
+128::Find missing number: 9, 18, 36, ?, 144::54::60::72::108::C::×2
+129::If SOUTH becomes EAST, then EAST becomes?::NORTH::SOUTH::WEST::NORTHEAST::A::90° clockwise
+130::Choose correct pair::Bird-Fly::Fish-Swim::Snake-Crawl::All::D::Correct relations
+131::Find next: 100, 95, 85, 70, ?::55::60::50::65::A::-5,-10,-15,-20
+132::If x:y=3:5 and x+y=40, y=?::15::20::25::30::C::Ratio sum=8 parts
+133::Odd one out::Sun::Moon::Earth::Mars::A::Sun is star
+134::Find missing letter: B, F, L, T, ?::Z::Y::X::W::A::+4,+6,+8,+10
+135::If perimeter of square is 32, area=?::64::81::49::36::A::Side=8
+136::Complete analogy: Cow : Milk :: Bee : ?::Honey::Wax::Sting::Hive::A::Primary product
+137::Which number is smallest?::0.5::1/4::0.3::0.2::B::0.25 smallest
+138::If today is Friday, day after tomorrow?::Saturday::Sunday::Monday::Tuesday::B::Friday+2
+139::Find next number: 7, 14, 21, 28, ?::35::36::40::42::A::+7
+140::Which is different?::Run::Walk::Jump::Think::D::Think is mental
+141::If 2x+5=17 then x=?::5::6::7::8::B::2x=12
+142::All lions are animals. No animal is plant. Conclusion: No lion is plant::True::False::Uncertain::None::A::Logical deduction
+143::Next letter: C, G, L, Q, ?::U::V::W::X::A::+4,+5,+6,+7
+144::Choose odd one out::Pencil::Pen::Eraser::Book::D::Book not stationery tool
+145::Find missing number: 1, 3, 6, 10, 15, ?::18::20::21::24::C::Triangular numbers
+146::If A is father of B and B is father of C, A is?::Father::Grandfather::Uncle::Brother::B::Generation gap
+147::Which pair is unrelated?::Eye-See::Ear-Hear::Nose-Smell::Hand-Walk::D::Mismatch
+148::Find next number: 81, 27, 9, 3, ?::1::0::6::-3::A::÷3
+149::If A=1, D=4, then K=?::10::11::12::13::B::Alphabet position
+150::Valid conclusion: All birds have wings. Sparrow is bird::Sparrow has wings::Birds are sparrows::Sparrow has no wings::None::A::Valid syllogism

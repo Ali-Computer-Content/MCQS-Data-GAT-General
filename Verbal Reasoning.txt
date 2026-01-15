@@ -1,0 +1,150 @@
+1::Select the synonym of "ABATE"::Increase::Lessen::Aggravate::Expand::B::Abate means to reduce in intensity or degree
+2::Select the antonym of "FRUGAL"::Economical::Thrifty::Lavish::Prudent::C::Frugal means economical, its opposite is lavish
+3::Choose the correct analogy: Book : Author :: Painting : ?::Gallery::Museum::Artist::Frame::C::A book is created by an author, a painting is created by an artist
+4::Fill in the blank: He is known for his _____ attitude toward the poor::Benevolent::Malignant::Hostile::Apathetic::A::Benevolent means kind and charitable
+5::Select the synonym of "CANDID"::Deceitful::Frank::Reserved::Indirect::B::Candid means honest and straightforward
+6::Select the antonym of "METICULOUS"::Careful::Precise::Negligent::Thorough::C::Meticulous means very careful, opposite is negligent
+7::Choose the correct analogy: Lawyer : Court :: Doctor : ?::Clinic::Hospital::Patient::Medicine::A::A lawyer works in court, a doctor works in a clinic
+8::Fill in the blank: The committee reached a _____ decision after hours of debate::Hasty::Consensus::Random::Biased::B::Consensus means general agreement
+9::Select the synonym of "OBSCURE"::Clear::Vague::Evident::Obvious::B::Obscure means unclear or vague
+10::Select the antonym of "OPTIMISTIC"::Hopeful::Positive::Pessimistic::Confident::C::Optimistic is hopeful, opposite is pessimistic
+11::Choose the correct analogy: Pen : Write :: Knife : ?::Cut::Sharp::Steel::Weapon::A::A pen is used to write, a knife is used to cut
+12::Fill in the blank: His explanation was too _____ to be understood::Explicit::Ambiguous::Clear::Logical::B::Ambiguous means unclear or open to multiple meanings
+13::Select the synonym of "TERSE"::Wordy::Brief::Lengthy::Verbose::B::Terse means brief and concise
+14::Select the antonym of "HOSTILE"::Aggressive::Friendly::Angry::Violent::B::Hostile means unfriendly, opposite is friendly
+15::Choose the correct analogy: Teacher : Student :: Doctor : ?::Medicine::Hospital::Patient::Nurse::C::A doctor treats a patient like a teacher teaches a student
+16::Fill in the blank: The scientist was _____ in his research methods::Careless::Rigorous::Lazy::Casual::B::Rigorous means extremely thorough and accurate
+17::Select the synonym of "ELUSIVE"::Easy::Difficult::Hard to catch::Obvious::C::Elusive means difficult to find or catch
+18::Select the antonym of "EXPAND"::Grow::Increase::Contract::Extend::C::Expand means to grow, opposite is contract
+19::Choose the correct analogy: Fuel : Fire :: Food : ?::Hunger::Energy::Stomach::Life::B::Fuel provides energy to fire, food provides energy to body
+20::Fill in the blank: The judge remained _____ despite public pressure::Impartial::Biased::Emotional::Angry::A::Impartial means fair and unbiased
+21::Select the synonym of "INHIBIT"::Encourage::Prevent::Promote::Assist::B::Inhibit means to hinder or prevent
+22::Select the antonym of "DORMANT"::Inactive::Sleeping::Active::Idle::C::Dormant means inactive, opposite is active
+23::Choose the correct analogy: Eye : See :: Ear : ?::Hear::Sound::Listen::Noise::A::Eyes see, ears hear
+24::Fill in the blank: His argument was completely _____ of logic::Full::Devoid::Rich::Capable::B::Devoid means completely lacking
+25::Select the synonym of "PRAGMATIC"::Idealistic::Practical::Theoretical::Dreamy::B::Pragmatic means practical
+26::Select the antonym of "TRANSPARENT"::Clear::Obvious::Opaque::Visible::C::Transparent means clear, opposite is opaque
+27::Choose the correct analogy: Bee : Hive :: Ant : ?::Hole::Nest::Hill::Colony::C::Bees live in hives, ants live in hills
+28::Fill in the blank: The plan failed due to _____ execution::Efficient::Flawless::Poor::Excellent::C::Poor execution leads to failure
+29::Select the synonym of "CONCISE"::Brief::Lengthy::Wordy::Detailed::A::Concise means brief and to the point
+30::Select the antonym of "RELUCTANT"::Unwilling::Hesitant::Eager::Resistant::C::Reluctant means unwilling, opposite is eager
+31::Choose the correct analogy: Fish : Water :: Bird : ?::Sky::Air::Nest::Tree::B::Fish live in water, birds live in air
+32::Fill in the blank: He gave a _____ response to the unexpected question::Prompt::Delayed::Confused::Silent::A::Prompt means quick and timely
+33::Select the synonym of "VIGOROUS"::Weak::Energetic::Lazy::Slow::B::Vigorous means full of energy
+34::Select the antonym of "SCARCE"::Rare::Limited::Abundant::Few::C::Scarce means limited, opposite is abundant
+35::Choose the correct analogy: Captain : Ship :: Pilot : ?::Airport::Plane::Flight::Cockpit::B::A captain commands a ship, a pilot commands a plane
+36::Fill in the blank: The rules are _____ and must be followed strictly::Flexible::Optional::Mandatory::Casual::C::Mandatory means compulsory
+37::Select the synonym of "PLAUSIBLE"::Unbelievable::Reasonable::Impossible::False::B::Plausible means believable or reasonable
+38::Select the antonym of "BENEFICIAL"::Helpful::Useful::Harmful::Advantageous::C::Beneficial means helpful, opposite is harmful
+39::Choose the correct analogy: Heart : Blood :: Lungs : ?::Oxygen::Air::Breathing::Veins::A::Heart pumps blood, lungs supply oxygen
+40::Fill in the blank: The speech was intended to _____ public confidence::Undermine::Destroy::Restore::Weaken::C::Restore means bring back
+41::Select the synonym of "ARDUOUS"::Easy::Simple::Difficult::Quick::C::Arduous means very difficult
+42::Select the antonym of "GENUINE"::Real::Authentic::Fake::Original::C::Genuine means real, opposite is fake
+43::Choose the correct analogy: Soldier : Army :: Player : ?::Game::Team::Coach::Field::B::A soldier belongs to an army, a player belongs to a team
+44::Fill in the blank: The policy was _____ criticized by experts::Harshly::Mildly::Lightly::Rarely::A::Harshly indicates strong criticism
+45::Select the synonym of "IMMINENT"::Distant::Near::Unlikely::Remote::B::Imminent means about to happen
+46::Select the antonym of "FLEXIBLE"::Soft::Adaptable::Rigid::Elastic::C::Flexible means adaptable, opposite is rigid
+47::Choose the correct analogy: Milk : Dairy :: Bread : ?::Bakery::Oven::Flour::Wheat::A::Milk comes from dairy, bread comes from bakery
+48::Fill in the blank: His behavior was completely _____ to social norms::Conforming::Acceptable::Contrary::Suitable::C::Contrary means opposite
+49::Select the synonym of "ELEVATE"::Lower::Raise::Drop::Reduce::B::Elevate means to raise
+50::Select the antonym of "CALM"::Peaceful::Quiet::Agitated::Relaxed::C::Calm means peaceful, opposite is agitated
+51::Select the synonym of "SCRUTINIZE"::Ignore::Examine closely::Glance::Avoid::B::Scrutinize means to examine carefully and in detail
+52::Select the antonym of "AMPLIFY"::Increase::Magnify::Reduce::Enhance::C::Amplify means to increase, opposite is reduce
+53::Fill in the blank: The proposal was rejected because it lacked _____ evidence::Concrete::Vague::Weak::Little::A::Concrete evidence means solid and definite proof
+54::Choose the correct analogy: Judge : Verdict :: Scientist : ?::Theory::Experiment::Conclusion::Hypothesis::C::A judge gives a verdict, a scientist reaches a conclusion
+55::Identify the correctly structured sentence::He don't like coffee::He doesn't like coffee::He didn't liked coffee::He don't likes coffee::B::Correct subject-verb agreement is "doesn't like"
+56::Select the synonym of "INTRICATE"::Simple::Complex::Plain::Easy::B::Intricate means complex or detailed
+57::Select the antonym of "CONCEAL"::Hide::Cover::Reveal::Mask::C::Conceal means to hide, opposite is reveal
+58::Fill in the blank: She handled the crisis with remarkable _____::Clumsiness::Composure::Confusion::Fear::B::Composure means calmness under pressure
+59::Choose the correct analogy: Seed : Tree :: Egg : ?::Bird::Shell::Nest::Feather::A::A seed grows into a tree, an egg grows into a bird
+60::Select the correct meaning of the idiom "Break the ice"::End a relationship::Start a conversation::Cause trouble::Remain silent::B::Break the ice means to initiate interaction
+61::Select the synonym of "ASSERT"::Deny::Declare firmly::Question::Whisper::B::Assert means to state firmly
+62::Select the antonym of "VAGUE"::Unclear::Ambiguous::Precise::Uncertain::C::Vague means unclear, opposite is precise
+63::Fill in the blank: His remarks were intended to _____ the tension::Aggravate::Ease::Increase::Worsen::B::Ease means to reduce tension
+64::Choose the correct analogy: Library : Books :: Museum : ?::Artifacts::Visitors::Paintings::History::A::Libraries store books, museums store artifacts
+65::Identify the correctly structured sentence::Neither the teacher nor the students was present::Neither the teacher nor the students were present::Neither the teacher nor students is present::Neither teacher nor students were present::B::Verb agrees with the nearer subject "students"
+66::Select the synonym of "PLIGHT"::Advantage::Difficult situation::Benefit::Comfort::B::Plight means a difficult or dangerous situation
+67::Select the antonym of "RESILIENT"::Flexible::Strong::Fragile::Elastic::C::Resilient means able to recover, opposite is fragile
+68::Fill in the blank: The explanation was too _____ for beginners to understand::Simple::Technical::Clear::Basic::B::Technical language is difficult for beginners
+69::Choose the correct analogy: Engine : Car :: Heart : ?::Blood::Human::Body::Brain::C::An engine powers a car, a heart powers the body
+70::Select the correct meaning of the idiom "Hit the nail on the head"::Make a mistake::Speak loudly::Be exactly right::Cause damage::C::The idiom means to be accurate
+71::Select the synonym of "OMIT"::Include::Add::Leave out::Insert::C::Omit means to leave out
+72::Select the antonym of "CONSISTENT"::Stable::Regular::Erratic::Uniform::C::Consistent means steady, opposite is erratic
+73::Fill in the blank: The manager was _____ impressed by her performance::Barely::Hardly::Highly::Slightly::C::Highly impressed indicates strong approval
+74::Choose the correct analogy: Password : Security :: Vaccine : ?::Disease::Prevention::Doctor::Injection::B::Passwords ensure security, vaccines provide prevention
+75::Identify the correctly structured sentence::Each of the players have a uniform::Each of the players has a uniform::Each player have uniforms::Each players has a uniform::B::Each is singular and takes "has"
+76::Select the synonym of "IMPARTIAL"::Biased::Fair::Prejudiced::Unjust::B::Impartial means fair and unbiased
+77::Select the antonym of "CEASE"::Stop::End::Continue::Halt::C::Cease means stop, opposite is continue
+78::Fill in the blank: His speech was full of _____ promises with no real plan::Hollow::Solid::Genuine::Practical::A::Hollow promises lack substance
+79::Choose the correct analogy: Compass : Direction :: Clock : ?::Time::Speed::Alarm::Sound::A::A compass shows direction, a clock shows time
+80::Select the correct meaning of the idiom "A blessing in disguise"::A hidden problem::An unexpected benefit::A clear loss::A fake reward::B::It means something good that seemed bad initially
+81::Select the synonym of "RETICENT"::Talkative::Reserved::Open::Loud::B::Reticent means quiet or reserved
+82::Select the antonym of "DENSE"::Thick::Compact::Sparse::Heavy::C::Dense means thick, opposite is sparse
+83::Fill in the blank: The report was rejected due to _____ data analysis::Accurate::Flawed::Detailed::Strong::B::Flawed analysis contains errors
+84::Choose the correct analogy: Keyboard : Typing :: Brush : ?::Painting::Coloring::Drawing::Art::A::A keyboard is used for typing, a brush for painting
+85::Identify the correctly structured sentence::The information provided are incorrect::The information provided is incorrect::Informations provided are incorrect::The informations is incorrect::B::Information is an uncountable noun and takes singular verb
+86::Select the synonym of "EXPLICIT"::Vague::Clear::Hidden::Uncertain::B::Explicit means clear and detailed
+87::Select the antonym of "HINDER"::Obstruct::Delay::Facilitate::Prevent::C::Hinder means obstruct, opposite is facilitate
+88::Fill in the blank: The scientist presented a _____ argument supported by evidence::Weak::Coherent::Confusing::Illogical::B::Coherent arguments are logical and well-structured
+89::Choose the correct analogy: Sun : Solar :: Moon : ?::Lunar::Night::Orbit::Sky::A::Solar relates to sun, lunar relates to moon
+90::Select the correct meaning of the idiom "Spill the beans"::Waste food::Reveal a secret::Make a mess::Lose money::B::The idiom means to disclose information
+91::Select the synonym of "PRELIMINARY"::Final::Initial::Concluding::Last::B::Preliminary means occurring at the beginning
+92::Select the antonym of "CHAOTIC"::Disorderly::Random::Organized::Confused::C::Chaotic means disordered, opposite is organized
+93::Fill in the blank: His confidence was _____ by repeated failures::Boosted::Shattered::Improved::Strengthened::B::Shattered confidence means badly damaged
+94::Choose the correct analogy: Map : Navigation :: Recipe : ?::Cooking::Ingredients::Kitchen::Taste::A::Maps help navigation, recipes help cooking
+95::Identify the correctly structured sentence::She is more smarter than her sister::She is smarter than her sister::She is more smart than her sister::She smarter than her sister::B::Comparative adjective "smarter" does not take "more"
+96::Select the synonym of "SUBSTANTIAL"::Minor::Significant::Tiny::Little::B::Substantial means large or significant
+97::Select the antonym of "COMPLY"::Obey::Follow::Resist::Accept::C::Comply means obey, opposite is resist
+98::Fill in the blank: The decision was made in _____ with company policy::Conflict::Violation::Compliance::Disagreement::C::Compliance means acting according to rules
+99::Choose the correct analogy: Thesis : Research :: Verdict : ?::Court::Trial::Judgment::Evidence::C::A thesis results from research, a verdict results in judgment
+100::Select the correct meaning of the idiom "On thin ice"::Very safe::In danger::Well prepared::Highly confident::B::On thin ice means in a risky situation
+101::Select the synonym of "CONFOUND"::Clarify::Confuse::Explain::Simplify::B::Confound means to confuse or perplex
+102::Select the antonym of "PLAINTIVE"::Sad::Mournful::Cheerful::Sorrowful::C::Plaintive means sad, opposite is cheerful
+103::Fill in the blank: His conclusion was based on _____ assumptions rather than facts::Valid::Sound::Unfounded::Logical::C::Unfounded assumptions lack evidence
+104::Choose the correct analogy: Evidence : Proof :: Clue : ?::Guess::Suspicion::Investigation::Solution::D::Clues lead to solutions just as evidence leads to proof
+105::Identify the tone of the statement: "The proposal is riddled with inconsistencies and careless errors."::Neutral::Appreciative::Critical::Optimistic::C::The tone shows strong criticism
+106::Select the synonym of "AMENABLE"::Stubborn::Uncooperative::Agreeable::Hostile::C::Amenable means willing or agreeable
+107::Select the antonym of "ABUNDANT"::Plentiful::Ample::Scarce::Sufficient::C::Abundant means plentiful, opposite is scarce
+108::Fill in the blank: The argument fails because it _____ correlation with causation::Distinguishes::Confuses::Separates::Ignores::B::A common logical fallacy is confusing correlation with causation
+109::Choose the correct analogy: Hypothesis : Experiment :: Diagnosis : ?::Medicine::Treatment::Doctor::Disease::B::A hypothesis is tested by experiment, a diagnosis is followed by treatment
+110::Which option best strengthens the argument: "Regular exercise improves mental health."::Exercise consumes time::Exercise reduces stress hormones::Some people dislike exercise::Gyms are expensive::B::Reducing stress hormones directly supports mental health improvement
+111::Select the synonym of "DETRIMENTAL"::Helpful::Beneficial::Harmful::Positive::C::Detrimental means harmful
+112::Select the antonym of "COHERENT"::Logical::Clear::Disjointed::Consistent::C::Coherent means well-organized, opposite is disjointed
+113::Fill in the blank: The study was criticized for its _____ sample size::Representative::Adequate::Insufficient::Reliable::C::An insufficient sample weakens research validity
+114::Choose the correct analogy: Blueprint : Building :: Script : ?::Actor::Movie::Dialogue::Scene::B::Blueprint guides building, script guides a movie
+115::Identify the assumption: "Online education is effective because students can learn at their own pace."::All students prefer online learning::Self-paced learning improves understanding::Online courses are cheaper::Teachers are unnecessary::B::The argument assumes self-paced learning enhances understanding
+116::Select the synonym of "PROLIFIC"::Unproductive::Rare::Highly productive::Limited::C::Prolific means producing a large amount
+117::Select the antonym of "TRANSGRESS"::Violate::Break::Obey::Infringe::C::Transgress means violate, opposite is obey
+118::Fill in the blank: His explanation was so _____ that no clarification was needed::Obscure::Lucid::Ambiguous::Confusing::B::Lucid means clear and easy to understand
+119::Choose the correct analogy: Lock : Key :: Question : ?::Answer::Exam::Book::Knowledge::A::A lock is opened by a key, a question is answered by an answer
+120::Which option best weakens the argument: "This drug is safe because it passed all laboratory tests."::The drug is expensive::Lab tests do not reflect long-term effects::Doctors recommend it::It is widely available::B::Lack of long-term data weakens the safety claim
+121::Select the synonym of "PRUDENT"::Careless::Wise::Reckless::Hasty::B::Prudent means wise and cautious
+122::Select the antonym of "INEVITABLE"::Certain::Unavoidable::Preventable::Sure::C::Inevitable means unavoidable, opposite is preventable
+123::Fill in the blank: The policy was introduced _____ public opposition::Despite::Because::Due to::Along with::A::Despite indicates contrast with opposition
+124::Choose the correct analogy: Catalyst : Reaction :: Motivation : ?::Effort::Action::Result::Energy::B::A catalyst triggers a reaction, motivation triggers action
+125::Identify the tone of the passage: "The findings suggest a promising direction for future research."::Pessimistic::Critical::Optimistic::Sarcastic::C::The tone shows optimism about future research
+126::Select the synonym of "CONCISE"::Wordy::Brief::Lengthy::Verbose::B::Concise means brief and clear
+127::Select the antonym of "MALLEABLE"::Flexible::Soft::Rigid::Adaptable::C::Malleable means easily shaped, opposite is rigid
+128::Fill in the blank: The manager's decision was _____ by financial constraints::Guided::Ignored::Rejected::Dismissed::A::Guided means influenced or directed
+129::Choose the correct analogy: Vaccine : Immunity :: Education : ?::Knowledge::School::Teacher::Degree::A::Vaccines give immunity, education gives knowledge
+130::Which option best supports the conclusion: "Reading daily improves vocabulary."::Books are expensive::Readers encounter new words frequently::Some people dislike reading::Libraries are quiet::B::Frequent exposure to new words supports vocabulary improvement
+131::Select the synonym of "AMBIVALENT"::Certain::Undecided::Confident::Determined::B::Ambivalent means having mixed feelings
+132::Select the antonym of "ROBUST"::Strong::Healthy::Weak::Durable::C::Robust means strong, opposite is weak
+133::Fill in the blank: His apology sounded _____ and failed to convince anyone::Sincere::Genuine::Hollow::Honest::C::Hollow apologies lack sincerity
+134::Choose the correct analogy: Judge : Justice :: Teacher : ?::School::Student::Education::Discipline::C::Judges deliver justice, teachers deliver education
+135::Identify the assumption: "The new software will increase productivity because it automates tasks."::Automation always saves time::Employees resist change::Software is expensive::Training is unnecessary::A::The argument assumes automation saves time
+136::Select the synonym of "TENACIOUS"::Weak::Persistent::Lazy::Passive::B::Tenacious means persistent
+137::Select the antonym of "CREDIBLE"::Believable::Trustworthy::Doubtful::Reliable::C::Credible means believable, opposite is doubtful
+138::Fill in the blank: The researcher's findings were _____ with previous studies::Inconsistent::Aligned::Contradictory::Unrelated::B::Aligned means in agreement
+139::Choose the correct analogy: Orchestra : Conductor :: Team : ?::Coach::Player::Referee::Captain::A::An orchestra is led by a conductor, a team by a coach
+140::Which option best weakens the claim: "Remote work increases employee efficiency."::Some employees lack home discipline::Remote work reduces commuting::Technology enables collaboration::Employees prefer flexibility::A::Lack of discipline weakens efficiency claim
+141::Select the synonym of "SUPERFLUOUS"::Necessary::Essential::Unnecessary::Vital::C::Superfluous means unnecessary
+142::Select the antonym of "EXACERBATE"::Worsen::Aggravate::Alleviate::Intensify::C::Exacerbate means worsen, opposite is alleviate
+143::Fill in the blank: The contract was _____ due to legal loopholes::Enforced::Nullified::Upheld::Validated::B::Nullified means declared invalid
+144::Choose the correct analogy: Telescope : Astronomy :: Microscope : ?::Biology::Physics::Chemistry::Medicine::A::Telescopes study astronomy, microscopes study biology
+145::Identify the tone: "While the idea is innovative, its execution leaves much to be desired."::Enthusiastic::Neutral::Mildly critical::Sarcastic::C::The tone shows controlled criticism
+146::Select the synonym of "METICULOUS"::Careless::Thorough::Hasty::Rough::B::Meticulous means very careful and precise
+147::Select the antonym of "AUGMENT"::Increase::Enhance::Reduce::Expand::C::Augment means increase, opposite is reduce
+148::Fill in the blank: His reasoning was _____ and failed to address the core issue::Sound::Flawed::Logical::Convincing::B::Flawed reasoning contains errors
+149::Choose the correct analogy: Archive : Records :: Museum : ?::Artifacts::Visitors::Guides::History::A::Archives store records, museums store artifacts
+150::Which option best supports the argument: "Public transport reduces urban pollution."::Cars are expensive::Fewer private vehicles reduce emissions::People prefer comfort::Roads are crowded::B::Reduced private vehicles directly lower emissions
